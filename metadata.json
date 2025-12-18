@@ -1,0 +1,8 @@
+{
+  "name": "Vager",
+  "description": "A high-fidelity prediction market for AI-generated viral moments. Creators generate cliffhanger scenarios using Veo, and fans bet on the outcome.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
